@@ -1,224 +1,127 @@
 <!doctype html>
+
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Contact Down The River for white water rafting reservations, general inquiries, and adventure information. Find our contact details and send us a message.">
-
     <meta name="author" content="Davina Luhilu">
-
     <title>Contact Us | Down The River White Water Rafting</title>
-
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
-
     <header>
-
         <img src="images/logo.png" alt="Down The River Logo">
-
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="trips.html">Trips</a>
             <a href="contact.html">Contact Us</a>
         </nav>
-
     </header>
-
-
     <main>
-
-
         <section class="contact-information">
-
-            <h1>Contact Us</h1>
-
+            <h1>Contact Down The River</h1>
             <h2>Down The River Company</h2>
-
             <address>
                 <strong>1502 Highway 191</strong><br>
                 Moab, UT 84532<br>
                 <strong>Phone:</strong>
                 <a href="tel:+19999999999">+1 999 999 9999</a><br>
                 <strong>Email:</strong>
-                <a href="mailto:info@downtheriver.com">
-                    info@downtheriver.com
-                </a>
+                <a href="mailto:info@downtheriver.com">info@downtheriver.com</a>
             </address>
-
         </section>
-
-
         <section class="contact-content">
-
             <div class="map">
-
                 <iframe src="https://www.google.com/maps/embed?pb=!1m15!1m10!1m3!1d3.1440981058924216!2d-109.54983950974257!3d38.573315535113956!2m1!1f0!3m2!1i1024!2i768!4f74.93068068071788!3m3!1m2!1s0x8747e1e59ab82d8d%3A0xb32b17af1d5c42d!2sMoab%2C%20UT%2084532%2C%20USA!3m2!1sen!2sza!4v1791196629755!5m2!1sen!2sza" title="Map showing the location of Down The River" loading="lazy" allowfullscreen>
                 </iframe>
-
             </div>
-
-
             <div class="contact-form">
-
                 <h2>Send Us a Message</h2>
-
                 <form action="#" method="get">
-
                     <div class="form-item">
-
                         <label for="fullname">Name:</label>
-
                         <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
-
                     </div>
-
-
                     <div class="form-item">
-
                         <label for="email">Email:</label>
-
                         <input type="email" id="email" name="email" placeholder="Enter your email address" required>
-
                     </div>
-
-
                     <fieldset>
-
                         <legend>Message Purpose:</legend>
-
-                        <label>
-                            <input type="radio" name="purpose" value="general-inquiry" required>
+                        <label for="general">
+                            <input type="radio" id="general" name="purpose" value="general-inquiry" required>
                             General Inquiry
                         </label>
-
-                        <label>
-                            <input type="radio" name="purpose" value="reservation-question">
+                        <label for="reservation">
+                            <input type="radio" id="reservation" name="purpose" value="reservation-question">
                             Reservation Question
                         </label>
-
-                        <label>
-                            <input type="radio" name="purpose" value="website-suggestion">
+                        <label for="suggestion">
+                            <input type="radio" id="suggestion" name="purpose" value="website-suggestion">
                             Website Suggestion
                         </label>
-
                     </fieldset>
-
-
                     <div class="form-item message-item">
-
                         <label for="message">Message:</label>
-
                         <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
-
                     </div>
-
-
                     <div class="newsletter">
-
                         <input type="checkbox" id="subscribe" name="subscribe">
-
                         <label for="subscribe">
                             Please subscribe me to the monthly newsletter
                         </label>
-
                     </div>
-
-
                     <button type="submit">Get in Touch!</button>
-
                 </form>
-
             </div>
-
         </section>
-
-
         <section class="employees">
-
             <h2>We Are Here to Serve You</h2>
-
             <div class="employee-gallery">
-
                 <figure>
-
                     <img src="images/employee-1.avif" alt="Portrait of our rafting guide">
-
                     <figcaption>
                         <strong>Leon Sterling</strong><br>
                         Head Rafting Guide
                     </figcaption>
-
                 </figure>
-
-
                 <figure>
-
                     <img src="images/employee-2avif.avif" alt="Portrait of our safety coordinator">
-
                     <figcaption>
                         <strong>David Vance</strong><br>
                         Safety Coordinator
                     </figcaption>
-
                 </figure>
-
-
                 <figure>
-
                     <img src="images/employee-3.avif" alt="Portrait of our customer service manager">
-
                     <figcaption>
                         <strong>Mary Morreti</strong><br>
                         Customer Service Manager
                     </figcaption>
-
                 </figure>
-
             </div>
-
         </section>
-
     </main>
-
-
     <footer>
-
         <p>
             &copy; 2026 Down The River | Davina Luhilu
         </p>
-
         <nav class="socialmedia">
-
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
-
                 <img src="images/facebook-icon.jpeg" alt="Facebook">
-
             </a>
-
-
             <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-
                 <img src="images/linkedin-icon.jpeg" alt="LinkedIn">
-
             </a>
-
-
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-
                 <img src="images/instagram-icon.jpeg" alt="Instagram">
-
             </a>
-
         </nav>
-
     </footer>
-
 </body>
 
 </html>
